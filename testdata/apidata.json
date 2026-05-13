@@ -1,0 +1,37 @@
+{
+    "firstname": "Jim",
+    "lastname": "Brown",
+    "totalprice": 111,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2018-01-01",
+        "checkout": "2019-01-01"
+    },
+    "additionalneeds": "Breakfast"
+}
+
+{
+    "postcalldata": {
+        "firstname": "Jim",
+            "lastname": "Carry",
+            "totalprice": 555,
+            "depositpaid": true,
+            "bookingdates": {
+                "checkin": "2018-01-01",
+                "checkout": "2019-01-01"
+            },
+            "additionalneeds": "Biriyani"
+    },
+
+    "putcalldata": {
+        "firstname": "Logan",
+            "lastname": "Vel",
+            "totalprice": 555,
+            "depositpaid": true,
+            "bookingdates": {
+                "checkin": "2018-01-01",
+                "checkout": "2019-01-01"
+            },
+            "additionalneeds": "Biriyani"
+    }
+}
